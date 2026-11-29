@@ -27,8 +27,6 @@ Todo el análisis se realiza en **un único notebook de Python**, desde la lectu
 
 El alineamiento contiene **1554 columnas**. Para este conjunto de secuencias, UPGMA y NJ recuperan **topologías no enraizadas distintas**. Los árboles y las tablas se generan al ejecutar el notebook; su interpretación y limitaciones se desarrollan en la memoria.
 
-![Comparación de árboles obtenidos con UPGMA y Neighbor-Joining](memoria/figuras/comparacion_arboles.png)
-
 ## Estructura del proyecto
 
 ```text
@@ -66,8 +64,7 @@ Abre `Filogenia_Panthera_UPGMA_NJ.ipynb`, selecciona el intérprete de `.venv` c
 
 ## Documentación
 
-- [Memoria técnica en PDF](memoria/memoria_filogenia_panthera.pdf)
-- [Fuente de la memoria en LaTeX](memoria/memoria_filogenia_panthera.tex)
+- [Memoria técnica en PDF](memoria_filogenia_panthera.pdf)
 - [Notebook del análisis](Filogenia_Panthera_UPGMA_NJ.ipynb)
 
 ## Alcance y procedencia
